@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #000;
+  background-image: radial-gradient(circle, #ffffff08 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Gradient text utility */
+.gradient-text {
+  background: linear-gradient(135deg, #fff 0%, #a78bfa 50%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glow on hover for cards */
+.card-glow:hover {
+  box-shadow: 0 0 0 1px #a78bfa33, 0 8px 32px #a78bfa18;
+}
+
+/* Splash screen word pulse */
+@keyframes pulse-word {
+  0%, 100% { opacity: 0.15; filter: blur(3px); transform: scale(0.97); }
+  50%       { opacity: 1;    filter: blur(0px); transform: scale(1.03); }
+}
+
+.splash-word {
+  animation: pulse-word 2.4s ease-in-out infinite;
+}
+
+/* Splash fade-out */
+.splash-fade {
+  transition: opacity 0.6s ease, filter 0.6s ease;
+}
+
+/* Main content blur-in */
+.content-blur-in {
+  transition: filter 0.9s ease;
+}
