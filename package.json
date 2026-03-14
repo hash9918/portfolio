@@ -1,20 +1,24 @@
 {
+  "homepage": "https://github.com/hash9918/portfolio",
   "name": "portfolio",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+"deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "react": "^18",
     "react-dom": "^18"
   },
   "devDependencies": {
-    "vite": "^5",
+    "@tailwindcss/vite": "^4",
     "@vitejs/plugin-react": "^4",
+    "gh-pages": "^6.3.0",
     "tailwindcss": "^4",
-    "@tailwindcss/vite": "^4"
+    "vite": "^5"
   }
 }
