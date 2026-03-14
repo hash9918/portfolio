@@ -1,6 +1,6 @@
 {
-  "homepage": "https://github.com/hash9918/portfolio",
   "name": "portfolio",
+  "homepage": "https://hash9918.github.io/portfolio",
   "private": true,
   "type": "module",
   "scripts": {
